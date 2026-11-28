@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://care-air.github.io/CareAir-Main/sitemap.xml

@@ -7,7 +7,7 @@ Static website for Care Air (AC maintenance, repair, installation and spare part
 - `styles-index.css` – all styles
 - `main.js` – mobile menu, hero thermostat, WhatsApp/email booking form
 - `404.html` – page shown for unknown addresses (GitHub Pages)
-- `robots.txt` – lets search engines index the site
+- `robots.txt` and `sitemap.xml` – search engine files
 
 ## Run locally
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder.
